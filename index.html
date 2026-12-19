@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IPX FIS</title>
+<meta name="claude:search" content="Aplicativo de fichas de inspeção de serviço (FIS) de uma construtora, que funciona sem internet. O inspetor escolhe o modelo, marca cada item como aprovado, reprovado ou não aplicável, anexa fotos tiradas na hora, colhe assinaturas na tela e imprime ou salva em PDF no layout oficial com relatório fotográfico. Visual vermelho, preto e branco.">
+<meta name="theme-color" content="#141416">
+<meta name="apple-mobile-web-app-title" content="IPX FIS">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <header class="bar">
+    <button class="ib" id="back" aria-label="Voltar" hidden>‹</button>
+    <img src="logo.png" alt="Impax" class="logo">
+    <div class="bt"><b id="barTitle">Fichas de Inspeção</b><small id="barSub">Qualidade · offline</small></div>
+    <button class="ib" id="cfgBtn" aria-label="Configurações">⚙</button>
+  </header>
+  <main id="view"></main>
+</div>
+<div id="print" aria-hidden="true"></div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="forms.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

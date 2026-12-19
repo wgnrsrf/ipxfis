@@ -1,0 +1,26 @@
+{
+  "name": "IPX FIS – Fichas de Inspeção de Serviço",
+  "short_name": "IPX FIS",
+  "description": "Fichas de Inspeção de Serviço (IPX-SGQ-FIS) offline, com fotos, assinatura e impressão no layout oficial.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#141416",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
